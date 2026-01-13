@@ -1,0 +1,253 @@
+.container {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+}
+
+.quizCard {
+  max-width: 48rem;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+
+  h1 {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+}
+
+.question {
+  margin-bottom: 1.5rem;
+  white-space: pre-line;
+  line-height: 1.6;
+}
+
+.optionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.optionButton {
+  width: 100%;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 2px solid;
+  transition: all 0.2s;
+  display: flex;
+  align-items: start;
+  gap: 0.75rem;
+  background-color: white;
+  border-color: #d1d5db;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background-color: #eff6ff;
+    border-color: #93c5fd;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  }
+
+  &:disabled {
+    cursor: default;
+  }
+
+  &.selected {
+    background-color: #3b82f6;
+    color: white;
+    border-color: #2563eb;
+    font-weight: 600;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+
+  &.correct {
+    background-color: #dcfce7;
+    border-color: #22c55e;
+    font-weight: bold;
+  }
+
+  &.incorrect {
+    background-color: #fee2e2;
+    border-color: #ef4444;
+    font-weight: bold;
+  }
+}
+
+.radioButton {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  border: 2px solid;
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-color: #9ca3af;
+
+  &.selected {
+    border-color: white;
+    background-color: white;
+  }
+
+  &.correct {
+    border-color: #16a34a;
+    background-color: #22c55e;
+  }
+
+  &.incorrect {
+    border-color: #dc2626;
+    background-color: #ef4444;
+  }
+}
+
+.radioButtonInner {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background-color: #3b82f6;
+
+  &.result {
+    background-color: white;
+  }
+}
+
+.optionText {
+  flex: 1;
+}
+
+.controls {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.submitButton {
+  padding: 0.5rem 1.5rem;
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+
+  &:hover {
+    background-color: #2563eb;
+  }
+}
+
+.nextButton {
+  padding: 0.5rem 1.5rem;
+  background-color: #22c55e;
+  color: white;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+
+  &:hover {
+    background-color: #16a34a;
+  }
+}
+
+.restartButton {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    color: #374151;
+  }
+}
+
+.resultContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f3f4f6;
+}
+
+.resultCard {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    margin-bottom: 1rem;
+  }
+}
+
+.resultIcon {
+  margin: 0 auto 1rem;
+}
+
+.resultButtons {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.tryAgainButton {
+  padding: 0.5rem 1rem;
+  background-color: #e5e7eb;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #d1d5db;
+  }
+}
+
+.reviewButton {
+  padding: 0.5rem 1rem;
+  background-color: #fb923c;
+  color: white;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #f97316;
+  }
+}
+
+.menuButton {
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+
+  &:hover {
+    background-color: #2563eb;
+  }
+}
