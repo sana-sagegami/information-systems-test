@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { RefreshCw, BookOpen, Award } from "lucide-react";
+import { RefreshCw, BookOpen, Award, ChevronLeft } from "lucide-react";
 import styles from "./index.module.scss";
 
 /* ===== 型定義 ===== */
@@ -526,6 +526,14 @@ const QuizApp: React.FC = () => {
     setShowResult(false);
   };
 
+  const handlePrevious = () => {
+    if (currentQuestion > 0) {
+      setCurrentQuestion((c: number) => c - 1);
+      setSelectedAnswer(null);
+      setShowResult(false);
+    }
+  };
+
   const restart = () => {
     setCurrentQuestion(0);
     setSelectedAnswer(null);
@@ -667,6 +675,14 @@ const QuizApp: React.FC = () => {
         </div>
 
         <div className={styles.controls}>
+          <button
+            onClick={handlePrevious}
+            disabled={currentQuestion === 0}
+            className={styles.previousButton}
+          >
+            <ChevronLeft size={18} /> 前へ
+          </button>
+
           <button onClick={backToMenu} className={styles.restartButton}>
             メニューに戻る
           </button>
